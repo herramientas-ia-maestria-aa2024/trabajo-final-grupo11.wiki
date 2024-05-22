@@ -1,3 +1,7 @@
-Welcome to the trabajo-final-grupo11 wiki!
-
 # 1. Introducción
+
+# 2. Marco teórico de las tecnologías/librerías usadas
+
+# 3. Descripción del dataset usado
+
+# 4. Descripción de los pasos realizados en el proyecto
