@@ -205,3 +205,7 @@ Funcionalidad General:
     Facilidad de Uso: La función read_csv de pandas es extremadamente versátil y admite diversos parámetros para manejar diferentes formatos y estructuras de archivos CSV, como especificar el delimitador, manejar valores faltantes, y más.
 
 Este fragmento de código es esencial para cargar datos desde un archivo CSV y comenzar el análisis utilizando las poderosas herramientas de pandas en Python.
+
+
+
+![Imagen](https://files.fm/u/5metwejknc)
