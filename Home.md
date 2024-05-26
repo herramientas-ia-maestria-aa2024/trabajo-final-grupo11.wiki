@@ -208,4 +208,4 @@ Este fragmento de código es esencial para cargar datos desde un archivo CSV y c
 
 
 
-![Descripción de la imagen](https://files.fm/u/5metwejknc#/view/9ezemurc7t)
+![Descripción de la imagen](https://www.thingiverse.com/thing:6598524)
