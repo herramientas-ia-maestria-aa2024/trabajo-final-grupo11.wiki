@@ -1,1 +1,1 @@
-Bienvenido al trabajo del Grupo 11
+![](https://github.com/herramientas-ia-maestria-aa2024/trabajo-final-grupo11/blob/main/home.PNG)
